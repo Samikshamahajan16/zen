@@ -1,0 +1,53 @@
+
+.feel-good-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+    height: 100vh; 
+  }
+  
+  .page-heading {
+    font-size: 56px;
+    color: #4A4E69;
+    margin-bottom: 50px;
+  }
+  
+  
+  .button-group {
+    display: flex;
+    gap: 70px;
+    width: 100%;
+    max-width: 1200px;
+    justify-content: center;
+  }
+  
+  
+  .feel-good-button {
+    flex: 1; 
+    padding: 30px 20px;
+    width: 700px; 
+    height: 350px; 
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+    background-color: #0984e3; 
+    border:none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-align: center;
+  }
+  .feel-good-button img {
+  
+    width: 100px; 
+    height: 100px;
+    margin-bottom: 20px;
+     margin-right: 20PX;
+  }
+  
+  
+  .feel-good-button:hover {
+    background-color: rgb(28, 32, 86); 
+  }
+  

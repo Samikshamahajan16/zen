@@ -1,0 +1,141 @@
+.stress-container {
+    margin: 20px;
+   display: flex;
+   flex-direction: column; 
+   align-items: center;
+   padding: 20px;
+   background-color: #f5f7fa; 
+   height: 100vh;
+   box-sizing: border-box;
+   margin-top: 90px;
+   margin-right: 0px;
+}
+
+.stress-top-section {
+   display: flex;
+   justify-content: space-between; 
+   align-items: center;
+   width: 100%;
+   max-width: 1200px; 
+   gap: 20px; 
+}
+
+.stress-info {
+ flex: 1;
+ padding-right: 20px;
+}
+
+.stress-info h1 {
+ font-size: 40px;
+   color: rgb(28, 32, 86); 
+   margin-bottom: 30px;
+   margin-top: 60px;
+   margin-left: 30px;
+}
+
+.stress-info p {
+ font-size: 25px;
+ line-height: 1.6;
+ color: #4A4E69; 
+ margin-left: 30px;
+}
+
+.stress-image {
+   flex: 1;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+.stress-image img {
+ max-width: 100%;
+ max-height: 70%;
+ border-radius: 12px;
+ box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.button-group {
+   margin-top: 0px;
+   margin-top: 100px;
+   display: flex;
+   flex-direction:row; 
+   gap: 100px; 
+   align-items: center; 
+   
+}
+
+.stress-button {
+ background-color:  rgb(28, 32, 86);
+   border: none;
+   color: white;
+   padding: 20px 30px;
+   font-size: 30px;
+   border-radius: 10px;
+   cursor: pointer;
+   transition: background-color 0.3s ease;
+   min-width: 200px;
+   text-align: center;
+   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+  
+   
+}
+
+.stress-button:hover {
+ background-color: #0984e3;
+}
+
+.content-section {
+ margin-top: 50px;
+ width: 100%;
+ text-align: center; 
+}
+
+.video-container {
+ 
+ margin-top: 20px;
+ display: flex;
+ justify-content: center;
+ 
+}
+
+.exercise-video {
+ width: 80%;
+ max-width: 600px;
+ width: 1000px;
+ height: 500px;
+ border-radius: 40px;
+ box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.audio-player {
+ margin-top: 20px;
+ text-align: center;
+
+}
+.qna-section {
+ margin-top: 20px;
+ padding: 15px;
+ border-top: 2px solid #ddd;
+ background-color: #f5f7fa;
+ width: 100%;
+}
+
+.question {
+ padding: 10px;
+ cursor: pointer;
+ border-bottom: 1px solid #ddd;
+}
+
+.question:hover {
+ background-color: #f1f1f1;
+}
+
+.answer {
+ margin-top: 5px;
+ padding-left: 15px;
+ color: #555;
+}
+
+.question strong {
+ color: #333;
+}
+

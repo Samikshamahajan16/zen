@@ -1,0 +1,32 @@
+
+
+.footer {
+    align-items: end;
+    bottom: 0;
+    width: 100%;
+    background-color: #f0f5f9;
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+    gap: 40px; 
+    font-size: 14px;
+    color: #4A4E69;
+    box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.1);
+    
+}
+
+.helpline-item {
+    display: flex;
+    align-items: center;
+    color: #636e72;
+}
+
+.helpline-number {
+    margin-left: 5px;
+    color: #0984e3;
+    text-decoration: none;
+}
+
+.helpline-number:hover {
+    text-decoration: underline;
+}

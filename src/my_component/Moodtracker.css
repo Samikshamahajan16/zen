@@ -1,0 +1,151 @@
+
+.moodtracker-container {
+    max-width: 800px;
+    margin-top: 1200px;
+    padding: 10px 20px;
+ 
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; 
+    padding-bottom: 10px;
+  }
+  
+  .moodtracker-header {
+    
+    font-size: 1.8rem;
+    color: #34495e;
+    font-weight: bold;
+    text-align: center;
+    flex-shrink: 0;
+  }
+  
+ 
+  .questionnaire-form {
+    flex: 1;
+    overflow-y: auto;
+    margin: 10px 0;
+    padding: 10px;
+  }
+  
+  .question {
+    margin-bottom: 15px;
+  }
+  
+  .question h4 {
+    font-size: 1rem;
+    color: #2d3436;
+    margin-bottom: 5px;
+  }
+  
+  .options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  
+  .option {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  
+  .option label {
+    font-size: 0.9rem;
+    color: #636e72;
+  }
+  
+  
+  .submit-btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+    color: #fff;
+    background-color: #3498db;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 10px;
+    align-self: center;
+  }
+  
+  .submit-btn:hover {
+    background-color: #74b9ff;
+    transform: translateY(-2px);
+  }
+  
+  .submit-btn:active {
+    transform: translateY(1px);
+  }
+  
+  
+  .chart-container {
+    
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: inline-block; 
+  }
+  
+  .chart-container.visible {
+    display: block; 
+  }
+  
+  .chart-title {
+    font-size: 1.3rem;
+    color: #34495e;
+    margin-bottom: 15px;
+    font-weight: bold;
+  }
+  
+  canvas {
+    max-width: 100%;
+    height: auto;
+  }
+  
+  @media (max-width: 768px) {
+    .moodtracker-container {
+      height: 100vh;
+    }
+  
+    .moodtracker-header {
+      font-size: 1.4rem;
+    }
+  
+    .submit-btn {
+      width: 100%;
+      padding: 10px;
+    }
+  
+    .questionnaire-form .question h4 {
+      font-size: 0.9rem;
+    }
+  
+    .options {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .moodtracker-container {
+      height: 100vh;
+    }
+  
+    .moodtracker-header {
+      font-size: 1.2rem;
+    }
+  
+    .submit-btn {
+      font-size: 0.8rem;
+      padding: 8px 12px;
+    }
+  
+    .questionnaire-form .question h4 {
+      font-size: 0.85rem;
+    }
+  }
+  
